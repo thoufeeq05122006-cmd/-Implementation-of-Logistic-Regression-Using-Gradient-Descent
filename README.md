@@ -8,10 +8,13 @@ To write a program to implement the the Logistic Regression Using Gradient Desce
 2. Anaconda – Python 3.7 Installation / Jupyter notebook
 
 ## Algorithm
-1. 
-2. 
-3. 
-4. 
+1.Import the required libraries, load the placement dataset using Pandas, create a copy of the dataset, and remove unnecessary columns (sl_no, salary).
+
+2.Convert all categorical values such as gender, board type, work experience, and specialization into numerical form using LabelEncoder.
+
+3.Separate the input features (x) and target variable (y), define the sigmoid function, loss function, and apply gradient descent to train the logistic regression model.
+
+4.Predict placement status using the trained model, calculate accuracy by comparing predicted and actual values, and test the model with new input data.
 
 ## Program:
 ```
