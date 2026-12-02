@@ -19,9 +19,8 @@ To write a program to implement the the Logistic Regression Using Gradient Desce
 ## Program:
 ```
 /*
-/*
-Developed by: BARATHRAJ N
-RegisterNumber:  212225043001
+Developed by: THOUFEEQ AHMED B
+RegisterNumber:  212225243003
 */
 
 import numpy as np
@@ -118,23 +117,19 @@ print("\nActual vs Predicted:")
 print(results)
 
 
-Developed by: THOUFEEQ AHMED B 
-RegisterNumber:  212225243003
-*/
 ```
 
 ## Output:
-<img width="957" height="643" alt="Screenshot 2026-11-29 164732" src="https://github.com/user-attachments/assets/4520f434-edb6-41bb-8b78-dc43dd7ad80c" />
-
-<img width="602" height="486" alt="Screenshot 2026-11-29 164751" src="https://github.com/user-attachments/assets/82750893-b493-4d43-af0b-eebae25ef7a1" />
-
-<img width="383" height="614" alt="Screenshot 2026-11-29 164759" src="https://github.com/user-attachments/assets/3795bd41-3bb8-4c9c-9023-a9b15ed70705" />
+<img width="1020" height="631" alt="Screenshot 2026-12-02 152206" src="https://github.com/user-attachments/assets/8e1a133f-195d-4163-8bd1-6af33b454b07" />
 
 
+<img width="613" height="493" alt="Screenshot 2026-12-02 152213" src="https://github.com/user-attachments/assets/ddefa914-ab4f-4beb-91d7-d6aa16cbc206" />
 
 
+<img width="409" height="615" alt="Screenshot 2026-12-02 152221" src="https://github.com/user-attachments/assets/26a5f03e-96e0-4462-a3c9-2a556a4abd21" />
 
 
 ## Result:
+
 Thus the program to implement the the Logistic Regression Using Gradient Descent is written and verified using python programming.
 
